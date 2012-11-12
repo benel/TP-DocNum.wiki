@@ -16,7 +16,7 @@ Testez quelques requêtes (<i><b>q</b>uery</i>) (avec les options `JSON` et `ind
 
 Demandez le surlignement (<i><b>h</b>igh<b>l</b>ight</i>) du contenu (`content`) et regardez le résultat à la fin de la réponse.
 
-Ne gardez comme liste de champs (<i><b>f</b>ields <b>l</b>ist</i>) que l'identifiant, l'auteur et le titre.
+Ne gardez comme liste de champs (<i><b>f</b>ields <b>l</b>ist</i>) que l'identifiant, l'auteur, le titre. Ajoutez de la même manière le rang (<emph>score</emph>).
 Que pensez-vous de la qualité moyenne des métadonnées enregistrées dans les documents par leurs auteurs ?
 
 Dans l'explorateur de schéma, observez les valeurs du champ correspondant au texte intégral.
