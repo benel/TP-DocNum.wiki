@@ -4,7 +4,7 @@ Lancez le service (à partir du dossier `example`) :
 
     java -jar start.jar
 
-Constituez un corpus (conséquent) de documents PDF ou récupérez le [corpus fourni](http://moodle.utt.fr/file.php/236/game_conference.zip). Copiez les fichiers PDF dans `exampledocs` et indexez les :
+Constituez un corpus (conséquent) de documents PDF ou récupérez le [corpus fourni](http://moodle.utt.fr/file.php/236/game_conference.zip). Copiez les fichiers PDF dans `exampledocs` et indexez-les :
 
     java -Dauto -jar post.jar *.pdf
 
