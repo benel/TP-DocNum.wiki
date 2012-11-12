@@ -12,10 +12,12 @@ Allez dans la [console](http://localhost:8983/solr/#/) d'administration.
 
 Vérifiez le nombre de documents indexés.
 
-Testez quelques requêtes (query) (avec les options `JSON` et `indent` pour plus de lisibilité).
+Testez quelques requêtes (<i><b>q</b>uery</i>) (avec les options `JSON` et `indent` pour plus de lisibilité).
 
-Ne gardez comme liste de champs (fields list) que l'identifiant, l'auteur le titre.
-Que pensez-vous de la qualité moyenne des métadonnées définies par les auteurs de documents ?
+Demandez le surlignement (<i><b>h</b>igh<b>l</b>ight</i>) du contenu (`content`) et regardez le résultat à la fin de la réponse.
+
+Ne gardez comme liste de champs (<i><b>f</b>ields <b>l</b>ist</i>) que l'identifiant, l'auteur et le titre.
+Que pensez-vous de la qualité moyenne des métadonnées enregistrées dans les documents par leurs auteurs ?
 
 Dans l'explorateur de schéma, observez les valeurs du champ correspondant au texte intégral.
 Que vous rappelle la forme de l'histogramme ?
