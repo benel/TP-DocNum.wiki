@@ -29,11 +29,11 @@ Réindexez le corpus :
   
 Vérifiez que le problème est corrigé.
   
-Regardez quels sont les traitements appliqués à cet index et vérifiez (toujours sur votre disque) le contenu des fichiers auxquels il est fait référence. 
+Regardez quels sont les traitements appliqués à cet index et vérifiez (toujours sur votre disque) le contenu des fichiers auxquels il est fait référence.
 
-Testez l'analyseur correspondant (en cliquant sur l'un des points d'interrogation) sur la chaîne `You'll be an O.A.S.I.S. member soon.`. 
+Testez l'analyseur correspondant (en cliquant sur l'un des points d'interrogation) sur la chaîne `You'll be an O.A.S.I.S. member soon.`.
 
-Comparez ce traitement avec ceux prévus pour les langues anglaises et françaises. 
+Comparez ce traitement avec ceux prévus pour les langues anglaises et françaises.
 
 Testez l'analyseur français avec la même phrase traduite en français.
 
