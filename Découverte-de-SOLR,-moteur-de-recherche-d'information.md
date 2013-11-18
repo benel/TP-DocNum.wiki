@@ -12,17 +12,16 @@ Allez dans la [console](http://localhost:8983/solr/#/) d'administration.
 
 Vérifiez le nombre de documents indexés.
 
-Testez quelques requêtes (<i><b>q</b>uery</i>) (avec les options `JSON` et `indent` pour plus de lisibilité).
+Testez quelques requêtes (<i><b>q</b>uery</i>) (par exemple "serious").
 
 Demandez le surlignement (<i><b>h</b>igh<b>l</b>ight</i>) du contenu (`content`) et regardez le résultat à la fin de la réponse.
 
 Ne gardez comme liste de champs (<i><b>f</b>ields <b>l</b>ist</i>) que l'identifiant, l'auteur, le titre. Ajoutez de la même manière le rang (<i>score</i>).
 Que pensez-vous de la qualité moyenne des métadonnées enregistrées dans les documents par leurs auteurs ?
 
-Dans l'explorateur de schéma, observez les valeurs du champ correspondant au texte intégral.
-Que vous rappelle la forme de l'histogramme ?
+Dans l'explorateur de schéma, chargez les 100 termes les plus fréquents du texte. Que vous rappelle la forme de l'histogramme ?
 
-Chargez les 100 termes les plus fréquents. Comment interprétez-vous l'omniprésence de certains termes sans rapport avec le corpus ?  Éditez le fichier de configuration `schema.xml` (sur votre disque dans `example/solr/collection1/conf`) pour corriger ce problème. Puis rechargez la configuration (administration de noyau).
+Comment interprétez-vous l'omniprésence de certains termes sans rapport avec le corpus ?  Éditez le fichier de configuration `schema.xml` (sur votre disque dans `example/solr/collection1/conf`) pour corriger ce problème. Puis rechargez la configuration (administration de noyau).
 
 Réindexez le corpus :
 
@@ -31,7 +30,7 @@ Réindexez le corpus :
   
 Vérifiez que le problème est corrigé.
   
-Regardez quels sont les traitements appliqués à cet index et vérifiez (toujours sur votre disque) le contenu des fichiers auxquels il est fait référence.
+Regardez dans le même fichier de configuration quels sont les traitements appliqués à cet index et vérifiez (toujours sur votre disque) le contenu des fichiers auxquels il est fait référence.
 
 Testez l'analyseur correspondant (en cliquant sur l'un des points d'interrogation) sur la chaîne `You'll be an O.A.S.I.S. member soon.`.
 
