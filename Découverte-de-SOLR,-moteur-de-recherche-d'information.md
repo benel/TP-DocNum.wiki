@@ -30,7 +30,7 @@ Réindexez le corpus :
   
 Vérifiez que le problème est corrigé.
   
-Regardez dans le même fichier de configuration quels sont les traitements appliqués à cet index et vérifiez (toujours sur votre disque) le contenu des fichiers auxquels il est fait référence.
+Regardez dans le même fichier de configuration quels sont les traitements appliqués à cet index (`fieldType name="text_general"`) et vérifiez (toujours sur votre disque) le contenu des fichiers auxquels il est fait référence.
 
 Testez l'analyseur correspondant (en cliquant sur l'un des points d'interrogation) sur la chaîne `You'll be an O.A.S.I.S. member soon.`.
 
