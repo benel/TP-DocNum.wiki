@@ -17,7 +17,7 @@ Testez quelques requêtes (<i><b>q</b>uery</i>) (par exemple "serious").
 Ne gardez comme liste de champs (<i><b>f</b>ields <b>l</b>ist</i>) que l'identifiant, l'auteur, le titre. Ajoutez de la même manière le rang (<i>score</i>).
 Que pensez-vous de la qualité moyenne des métadonnées enregistrées dans les documents par leurs auteurs ?
 
-Demandez le surlignement (<i><b>h</b>igh<b>l</b>ight</i>) du contenu (`hl.fl:content`) et regardez le résultat à la fin de la réponse.
+Demandez le surlignement (<i><b>h</b>igh<b>l</b>ight</i>) du champ (<i><b>f</b>ields <b>l</b>ist</i>) de contenu (<i>content</i>) et regardez le résultat à la fin de la réponse.
 
 Dans l'explorateur de schéma, chargez les termes les plus fréquents du "texte". Que vous rappelle la forme de l'histogramme ?
 
