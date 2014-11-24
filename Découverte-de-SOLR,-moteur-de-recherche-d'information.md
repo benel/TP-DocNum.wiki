@@ -19,7 +19,7 @@ Que pensez-vous de la qualité moyenne des métadonnées enregistrées dans les 
 
 Demandez le surlignement (<i><b>h</b>igh<b>l</b>ight</i>) du champ (<i><b>f</b>ields <b>l</b>ist</i>) de contenu (<i>content</i>) et regardez le résultat à la fin de la réponse.
 
-Dans l'explorateur de schéma, chargez les termes les plus fréquents du "texte". Que vous rappelle la forme de l'histogramme ?
+Dans l'explorateur de schéma, chargez les termes les plus fréquents du texte (<i>text</i>). Que vous rappelle la forme de l'histogramme ?
 
 Comment interprétez-vous l'omniprésence de certains termes sans rapport avec le corpus ?  Éditez le fichier de configuration `schema.xml` (sur votre disque dans `example/solr/collection1/conf`) pour corriger ce problème. Puis rechargez la configuration (administration de noyau).
 
