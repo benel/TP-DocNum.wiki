@@ -9,16 +9,15 @@ Ouvrez un nouveau terminal dans ce dossier, puis indexez les documents :
 
     java -Dauto -jar post.jar *.pdf
 
-Allez dans la <a href="http://localhost:8983/solr/#/~cores">console d'administration</a>.
+Allez dans la <a href="http://localhost:8983/solr/#/~cores">console d'administration</a> et vérifiez le nombre de documents indexés.
 
-Vérifiez le nombre de documents indexés.
-
+Sélectionnez le "noyau" et ouvrez l'outil pour faire des requêtes. 
 Testez quelques requêtes (<i><b>q</b>uery</i>) (par exemple "serious").
-
-Demandez le surlignement (<i><b>h</b>igh<b>l</b>ight</i>) du contenu (`content`) et regardez le résultat à la fin de la réponse.
 
 Ne gardez comme liste de champs (<i><b>f</b>ields <b>l</b>ist</i>) que l'identifiant, l'auteur, le titre. Ajoutez de la même manière le rang (<i>score</i>).
 Que pensez-vous de la qualité moyenne des métadonnées enregistrées dans les documents par leurs auteurs ?
+
+Demandez le surlignement (<i><b>h</b>igh<b>l</b>ight</i>) du contenu (`hl.fl:content`) et regardez le résultat à la fin de la réponse.
 
 Dans l'explorateur de schéma, chargez les 100 termes les plus fréquents du texte. Que vous rappelle la forme de l'histogramme ?
 
