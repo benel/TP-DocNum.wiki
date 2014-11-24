@@ -38,4 +38,4 @@ Comparez ce traitement avec ceux prévus pour la langue française, la langue an
 
 Testez l'analyseur français avec la même phrase traduite en français.
 
-Testez ensuite l'analyseur phonétique. À quoi cela peut-il servir ?
+Testez ensuite l'analyseur phonétique. À quoi cela peut-il servir ? Testez votre hypothèse en remplissant l'autre champ de manière adéquate.
