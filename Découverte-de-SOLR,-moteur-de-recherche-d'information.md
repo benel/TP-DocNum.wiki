@@ -4,7 +4,8 @@ Lancez le service (à partir du dossier `example`) :
 
     java -jar start.jar
 
-Constituez un corpus (conséquent) de documents PDF ou récupérez le [corpus fourni](http://elearning.utt.fr/file.php/437/game_conference.zip). Copiez les fichiers PDF dans `exampledocs` et indexez-les (dans un **autre** terminal) :
+Constituez un corpus (conséquent) de documents PDF ou récupérez le [corpus fourni](http://elearning.utt.fr/file.php/437/game_conference.zip). Copiez les fichiers PDF dans `exampledocs`.
+Ouvrez un nouveau terminal dans ce dossier, puis indexez les documents :
 
     java -Dauto -jar post.jar *.pdf
 
