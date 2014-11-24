@@ -9,7 +9,7 @@ Ouvrez un nouveau terminal dans ce dossier, puis indexez les documents :
 
     java -Dauto -jar post.jar *.pdf
 
-Allez dans la [console](http://localhost:8983/solr/#/%7Ecores) d'administration.
+Allez dans la <a href="http://localhost:8983/solr/#/~cores">console d'administration</a>.
 
 Vérifiez le nombre de documents indexés.
 
