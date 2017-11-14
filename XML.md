@@ -25,7 +25,7 @@ Dans cette partie, nous utiliserons une [DTD réelle](https://fr.wikipedia.org/w
 Dans cette partie, nous définirons notre propre DTD, spécialisée pour les CV. 
 
 - Créez un fichier `cv.rnc` et ouvrez le dans votre éditeur.
-- Écrivez un schéma au format Relax NG Compact permettant de valider le document apollinaire_cv.xml.
+- Écrivez un schéma au format Relax NG Compact permettant de valider le document `apollinaire_cv.xml`.
 - Avec Trang (`java - jar trang.jar`), convertissez le en schéma RNG (Relax NG normal).
 - Testez la validité de votre document par rapport à ce schéma RNG (avec `xmllint`). Corrigez si nécessaire votre fichier RNC et recommencez le processus jusqu'à ce que la validation réussisse.
 - Convertissez votre schéma en DTD. Corrigez si nécessaire votre fichier RNC et recommencez le processus jusqu'à ce que la conversion réussisse.
