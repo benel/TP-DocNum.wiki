@@ -1,1 +1,1 @@
-Welcome to the TP-Solr wiki!
+Travaux pratiques sur les documents numériques
