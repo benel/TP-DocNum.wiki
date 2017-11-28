@@ -9,7 +9,7 @@ Vous êtes chargé de configurer un « moteur sémantique » pour un hôpital 
 
 ## Cas réel
 
-- Récupérez les fichiers nécessaires au TP (avec `git clone`). Prenez connaissance de la structure du fichier `xml/bch9?.xml`.
+- Récupérez les fichiers nécessaires au TP (avec `git clone`). Prenez connaissance de la structure des fichiers `xml/bch9?.xml`.
 - Quel type de motifs peut-on utiliser pour extraire les titres des sections de niveau 1 ? Testez le avec l'utilitaire disponible dans la ligne de commande. Modifiez le motif pour les niveaux 2, puis 3, etc. Apparemment, à quoi correspond chaque niveau de la hiérarchie des titres dans ce fichier ? À quoi correspondent les deux fichiers ?
 - En vous appuyant sur les réponses de la question précédente, déterminez ce que l'on dit du **site** de Trypitos en **1995** et **1996** ?
 - En archéologie (le domaine de ces documents), `MR` est une abréviation pour l'époque du Minoen récent. Quel type de motifs peut-on utiliser pour trouver les passages qui concernent cette époque ? Testez le avec l'utilitaire disponible dans la ligne de commande. 
