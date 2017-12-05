@@ -4,7 +4,7 @@ PLMXML est un format défini par Siemens et que l'on peut utiliser comme format 
 
 ![](2_cylinder_engine.jpg)
 
-*Fig.1 – Représentation CAO du fichier PLMXML fourni – Moteur à deux cylindres (auteur : Siemens, tous droits réservés).*
+*Fig.1 – Visualisation du fichier PLMXML fourni – Moteur à deux cylindres (auteur : Siemens, tous droits réservés).*
 
 Dans le principe, ce document doit permettre la gestion du produit tout au long de son cycle de vie. 
 Dans la pratique cependant, beaucoup des métiers concernés n'ont ni les logiciels compatibles avec ce format ni les compétences en génie mécanique nécessaires pour interpréter un document conçu par et pour des ingénieurs. 
