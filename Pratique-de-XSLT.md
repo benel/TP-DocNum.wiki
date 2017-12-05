@@ -19,3 +19,8 @@ chaise | <ul><li>dossier</li><li>assise</li><li>pied</li><li>pied</li><li>pied</
 dossier| – Pièce de base –
 assise | – Pièce de base –
 pied   | – Pièce de base –
+
+Vous sont fournis (si vous lancez `git clone https://github.com/benel/TP-DocNum.git`) : 
+- `xslt/cv2html.xsl` – l'exemple de XSLT vu en cours,
+- `xml/engine.plmxml` – le fichier XML à convertir,
+- `dtd/plmxml.dtd` – une DTD subsumant le fichier XML à convertir.
