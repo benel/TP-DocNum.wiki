@@ -1,6 +1,6 @@
 # Cas d'application
 
-PLMXML est un format défini par Siemens et que l'on peut générer par exemple à partir des logiciels de CAO. 
+PLMXML est un format défini par Siemens et que l'on peut utiliser comme format d'export dans les logiciels de CAO. 
 
 ![](2_cylinder_engine.jpg)
 
