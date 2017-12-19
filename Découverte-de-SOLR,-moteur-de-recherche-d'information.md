@@ -11,7 +11,7 @@ bin/solr start
 bin/solr create -c cnt2009
 bin/solr create -c cnt2017
 ``` 
-- Téléchargez sur votre bureau [les articles à indexer](https://filesender.renater.fr/download.php?files_ids=2198571). Puis faites les indexer par le moteur de recherche : 
+- Téléchargez sur votre bureau [les articles à indexer](https://filesender.renater.fr/?s=download&token=c17aaa64-6da7-1143-51d4-42baff8a4ff8). Puis faites les indexer par le moteur de recherche : 
 ```shell
 bin/post -c cnt2009 ~/Desktop/CnT/2009
 bin/post -c cnt2017 ~/Desktop/CnT/2017
