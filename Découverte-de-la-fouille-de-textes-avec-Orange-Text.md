@@ -11,4 +11,6 @@
 
 # À vous de jouer !
 
-Explorez librement l'application d'autres traitements sur ce corpus (ou sur un autre de votre choix). À chaque fois que le flux obtenu vous semble intéressant (d'un point de vue pédagogique ou simplement de son usage), décrivez le de manière reproductible dans le forum dédié (n'oubliez pas de mettre une copie d'écran du diagramme de flux et de préciser les paramètres importants de chaque traitement).
+Explorez librement l'application d'autres traitements sur ce corpus (ou sur un autre de votre choix). 
+
+À chaque fois que le flux obtenu vous semble intéressant (d'un point de vue pédagogique ou simplement de son usage), décrivez le de manière reproductible dans le [forum dédié](https://elearning.utt.fr/mod/forum/view.php?id=66549).
