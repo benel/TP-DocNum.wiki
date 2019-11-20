@@ -1,4 +1,6 @@
-Avant de commencer, téléchargez les TP en tapant dans un terminal :  
+Pour la plupart des TP nous utiliserons des "ligne de commande UNIX". Si vous n'en avez jamais utilisées, faites vous expliquer par un collègue ou par l'enseignant, la forme générale d'une commande ainsi que les quelques commandes permettant de se déplacer dans un système de fichier (`pwd`, `ls`, `cd`).
+
+Dans le terminal, déplacez vous sur le bureau et téléchargez les TP :  
 
 ```shell
 git clone https://github.com/benel/TP-DocNum.git
