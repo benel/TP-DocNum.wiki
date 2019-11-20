@@ -7,8 +7,8 @@ git clone https://github.com/benel/TP-DocNum.git
 ## XML "bien formé"
 
 - Ouvrez `apollinaire_docbook.xml` dans un éditeur avec coloration syntaxique (vim, MacVim, Atom...).
-- Dans un terminal, lancez la commande `xmllint` appliquée à ce fichier. Elle va détecter les problèmes de forme XML et uniquement ceux-là. 
-- *En fonction des messages d'erreurs*, corrigez le fichier.
+- Dans un terminal, lancez la commande `xmllint` appliquée à ce fichier. Elle va détecter les problèmes de forme XML et uniquement ceux-là. L'un des enjeux est d'apprendre à interpréter les messages d'erreurs, l'autre étant bien-sûr de faire le lien avec les règles vues en cours.
+- *En fonction des messages d'erreurs*, corrigez le fichier. 
 
 ## XML valide par rapport à un schéma
 
