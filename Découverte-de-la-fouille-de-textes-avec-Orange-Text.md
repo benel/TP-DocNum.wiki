@@ -1,6 +1,6 @@
 # Pré-requis
 
-- Le logiciel [Orange](https://orange.biolab.si) de l'Université de Ljubljana doit être installé.
+- Le logiciel [Orange](https://orange.biolab.si/download/) de l'Université de Ljubljana doit être installé.
 - L'add-on `text` doit être activé.
 
 # Premiers pas
