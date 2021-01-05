@@ -6,7 +6,7 @@
 # Premiers pas
 
 1. Dans l'accordéon à gauche, affichez les actions de fouille de textes. Faites glisser un corpus et un nuage de mots sur la feuille de travail. Modifiez les paramètres du corpus pour choisir les contes de Grimm. Reliez les deux traitements et observez le résultat.
-2. Améliorez le résultat avec un traitement intermédiaire (*preprocessing*) filtrant les mots "vides".  Testez avec une liste de "mots vides" (*stopwords*), puis avec en ne gardant que les mots spécifiques à un document (*document frequency* ≤ 70%).
+2. Améliorez le résultat avec un traitement intermédiaire (*preprocessing*) filtrant les pronoms, déterminants, auxiliaires : testez d'abord avec une liste de "mots vides" (*stopwords*), puis avec en ne gardant que les mots spécifiques à un document (*document frequency* ≤ 70%).
 3. Chaînez le nuage de mots avec un autre nuage de mots ou avec une concordance. Quel est l'effet du premier sur les seconds ?
 
 # À vous de jouer !
