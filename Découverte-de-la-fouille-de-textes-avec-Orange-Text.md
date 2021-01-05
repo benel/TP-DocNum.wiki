@@ -13,8 +13,8 @@
 
 Explorez librement l'application d'autres traitements sur ce corpus (ou sur un autre de votre choix). 
 
-À chaque fois que le flux obtenu vous semble intéressant (d'un point de vue pédagogique ou simplement de son usage), décrivez le de manière reproductible dans votre fil RocketChat [forum dédié](https://moodle.utt.fr/mod/forum/view.php?id=6123). 
-N'oubliez pas :
+À chaque fois que le flux obtenu vous semble intéressant (d'un point de vue pédagogique ou simplement de son usage), 
+décrivez le de manière reproductible dans un nouveau fil de [notre salon RocketChat](https://rocketchat.utt.fr/group/a20_if09). N'oubliez pas :
 
 - de mettre une copie d'écran du diagramme de flux, 
 - de préciser les paramètres importants de chaque traitement,
