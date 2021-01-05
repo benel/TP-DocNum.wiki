@@ -6,11 +6,16 @@
 # Premiers pas
 
 1. Dans l'accordéon à gauche, affichez les actions de fouille de textes. Faites glisser un corpus et un nuage de mots sur la feuille de travail. Modifiez les paramètres du corpus pour choisir les contes de Grimm. Reliez les deux traitements et observez le résultat.
-2. Améliorez le résultat avec un traitement intermédiaire. Comme vu en cours, vérifiez qu'il y a deux manières de le faire.
-3. Essayez de chaîner le nuage de mots avec un autre nuage de mots ou avec une concordance. Quel est l'effet du premier sur les seconds ?
+2. Améliorez le résultat avec un traitement intermédiaire (*preprocessing*) filtrant les mots "vides".  Testez avec une liste de "mots vides" (*stopwords*), puis avec en ne gardant que les mots spécifiques à un document (*document frequency* ≤ 70%).
+3. Chaînez le nuage de mots avec un autre nuage de mots ou avec une concordance. Quel est l'effet du premier sur les seconds ?
 
 # À vous de jouer !
 
 Explorez librement l'application d'autres traitements sur ce corpus (ou sur un autre de votre choix). 
 
-À chaque fois que le flux obtenu vous semble intéressant (d'un point de vue pédagogique ou simplement de son usage), décrivez le de manière reproductible dans le [forum dédié](https://moodle.utt.fr/mod/forum/view.php?id=6123).
+À chaque fois que le flux obtenu vous semble intéressant (d'un point de vue pédagogique ou simplement de son usage), décrivez le de manière reproductible dans votre fil RocketChat [forum dédié](https://moodle.utt.fr/mod/forum/view.php?id=6123). 
+N'oubliez pas :
+
+- de mettre une copie d'écran du diagramme de flux, 
+- de préciser les paramètres importants de chaque traitement,
+- d'indiquer en quoi les résultats obtenus vous semblent intéressants.
