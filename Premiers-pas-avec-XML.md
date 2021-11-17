@@ -26,11 +26,13 @@
 
 ## XML valide par rapport à un schéma
 
+On appelle "schéma" ou "définition de type de document" (DTD) les règles spécifiques d'un format.
+ 
 Commencez par regarder avec attention le [tutoriel sur XML](https://drive2.demo.renater.fr/index.php/s/gRX39p3aMx6eDbt) (7').
 
 ### Correction d'une fichier XML pour instancier un schéma
 
-Dans cette partie, nous utiliserons une [DTD réelle](https://fr.wikipedia.org/wiki/DocBook) utilisée pour rédiger de la documentation technique notamment en informatique.
+Dans cette partie, nous utiliserons un [DTD réelle](https://fr.wikipedia.org/wiki/DocBook) utilisée pour rédiger de la documentation technique notamment en informatique.
 
 - Dans un terminal, lancez la commande `xmllint` sans argument pour avoir la liste de ses options. Repérer celle qui permet de vérifier la validité par rapport à une DTD.
 - Appliquez la commande avec l'option trouvée, toujours sur le même fichier. Mettez en paramètre, le chemin de la DTD à savoir `dtd/docbookx.dtd`. 
