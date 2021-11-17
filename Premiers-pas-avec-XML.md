@@ -14,8 +14,9 @@
 - installé Atom (éditeur avec coloration syntaxique),
 - au choix : 
   - testé le terminal de macOS,
-  - installé Ubuntu sous WSL2 (vous devrez installer **en plus** `xmllint` avec la commande `sudo apt install libxml2-utils`).
-- "cloné" l'entrepôt Git de l'UE. 
+  - installé Ubuntu sous WSL2 (vous devrez installer **en plus** `xmllint` avec la commande `sudo apt install libxml2-utils`),
+- "cloné" l'entrepôt Git de l'UE,
+- installé Docker Desktop.
 
 ## XML "bien formé"
 
@@ -24,6 +25,8 @@
 - *En fonction des messages d'erreurs*, corrigez le fichier. Il faudra donc lire les intitulés avec attention et repérer le numéro de ligne où l'analyseur réalise qu'il y a un problème (attention, le problème à corriger est parfois avant). Si vous voyez d'autres choses qui semblent être des erreurs mais qui ne sont pas signalées à ce stade, merci de ne pas les corriger tout de suite. Les erreurs de syntaxe ont souvent des effets en cascade : à condition de les traiter dans l'ordre, il est courant qu'en en corrigeant un, les autres disparaissent. 
 
 ## XML valide par rapport à un schéma
+
+Commencez par regarder avec attention le [tutoriel sur XML](https://drive2.demo.renater.fr/index.php/s/gRX39p3aMx6eDbt) (7').
 
 ### Correction d'une fichier XML pour instancier un schéma
 
@@ -37,12 +40,9 @@ Dans cette partie, nous utiliserons une [DTD réelle](https://fr.wikipedia.org/w
 
 Dans cette partie, nous définirons notre propre DTD, spécialisée pour les CV. 
 
-- Créez un fichier `cv.rnc` et ouvrez le dans votre éditeur.
-- Écrivez un schéma au format Relax NG Compact permettant de valider le document `apollinaire_cv.xml`.
-- Avec Trang (`java -jar trang.jar`), convertissez le en schéma RNG (Relax NG normal).
-- Testez la validité de votre document par rapport à ce schéma RNG (avec `xmllint`). Corrigez si nécessaire votre fichier RNC et recommencez le processus jusqu'à ce que la validation réussisse.
-- Convertissez votre schéma en DTD. Corrigez si nécessaire votre fichier RNC et recommencez le processus jusqu'à ce que la conversion réussisse.
-- Convertissez votre schéma en XSD. 
-
-
+- Ouvrez le fichier `xml/apollinaire_cv.xml`. C'est notre exemple : il faudra donc éviter de le modifier.
+- Utilisez l'outil adapté pour extraire la structure générique du fichier au format "rnc" (Relax NG compact), plus lisible. 
+- En combinant les deux outils, vérifiez que la structure instanciée par le premier fichier subsume le second (indice : le format rng est compatible avec les deux outils). 
+- Testez des modifications dans votre schéma RNC (en enlevant ou ajoutant des `?`, en changeant les `+` par des `*`, en remplaçant les `,` par des `&`, en remplaçant un xsd:NCNAME par une liste de constantes). Testez ce que cela change lors de la vérification de votre exemple.
+- Choisissez la spécification finale du format et argumentez chacun de vos choix auprès de l'enseignant.
 
