@@ -6,7 +6,7 @@
 
 **Objectifs du TP** : Au cours de ce TP, nous allons : 
 1. Vérifier que la structure d'un fichier respecte les règles génériques de XML,
-2. Vérifier que la structure d'un fichier respecte les règles spécifiques d'un format basé sur XML,
+2. Vérifier que la structure d'un fichier respecte les règles spécifiques d'un format donné (basé sur XML),
 3. Définir les règles spécifiques d'un format basé sur XML de sorte qu'il subsume des fichiers existants.
 
 **Pré-requis** : Précédemment vous avez : 
