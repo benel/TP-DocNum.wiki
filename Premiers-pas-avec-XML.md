@@ -43,6 +43,6 @@ Dans cette partie, nous définirons notre propre DTD, spécialisée pour les CV.
 - Ouvrez le fichier `xml/apollinaire_cv.xml`. C'est notre exemple : il faudra donc éviter de le modifier.
 - Utilisez l'outil adapté pour extraire la structure générique du fichier au format "rnc" (Relax NG compact), plus lisible. 
 - En combinant les deux outils, vérifiez que la structure instanciée par le premier fichier subsume le second (indice : le format rng est compatible avec les deux outils). 
-- Testez des modifications dans votre schéma RNC (en enlevant ou ajoutant des `?`, en changeant les `+` par des `*`, en remplaçant les `,` par des `&`, en remplaçant un xsd:NCNAME par une liste de constantes). Testez ce que cela change lors de la vérification de votre exemple.
+- Testez des modifications dans votre schéma RNC (en enlevant ou ajoutant des `?`, en changeant les `+` par des `*`, en remplaçant les `,` par des `&`, en remplaçant un `xsd:NCNAME` par une liste de constantes). Testez ce que cela change lors de la vérification de votre exemple.
 - Choisissez la spécification finale du format et argumentez chacun de vos choix auprès de l'enseignant.
 
