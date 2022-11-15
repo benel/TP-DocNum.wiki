@@ -1,4 +1,4 @@
-`XML` signifie "langage de balisage extensible". Comme son nom l'indique, il s'agit d'une syntaxe générique que l'on peut *étendre* pour en faire un format (spécifique). L'intérêt de se baser sur XML pour son propre format est que l'on peut réutiliser des traitements (et donc des outils préexistants) génériques : 
+> `XML` signifie "langage de balisage extensible". Comme son nom l'indique, il s'agit d'une syntaxe générique que l'on peut *étendre* pour en faire un format (spécifique). L'intérêt de se baser sur XML pour son propre format est que l'on peut réutiliser des traitements (et donc des outils préexistants) génériques : 
 
 - vérifier que le fichier respecte les spécifications du format (TP n°1),
 - extraire une partie du fichier (TP n°2),
