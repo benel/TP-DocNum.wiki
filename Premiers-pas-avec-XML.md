@@ -9,14 +9,7 @@
 2. Vérifier que la structure d'un fichier respecte les règles spécifiques d'un format donné (basé sur XML),
 3. Définir les règles spécifiques d'un format basé sur XML de sorte qu'il subsume des fichiers existants.
 
-**Pré-requis** : Précédemment vous avez : 
-
-- installé Atom (éditeur avec coloration syntaxique),
-- au choix : 
-  - testé le terminal de macOS,
-  - installé Ubuntu sous WSL2 (vous devrez installer **en plus** `xmllint` avec la commande `sudo apt install libxml2-utils`),
-- "cloné" l'entrepôt Git de l'UE,
-- installé Docker Desktop.
+**Pré-requis** : Précédemment vous avez suivi mes instructions pour unifier vos éditeurs (coloration syntaxique des fichiers DTD, RNC, XML et XSL), vos terminaux (bash ou zsh), et à l'intérieur de ces terminaux vous avez accès à `git` et `docker`. 
 
 ## XML "bien formé"
 
