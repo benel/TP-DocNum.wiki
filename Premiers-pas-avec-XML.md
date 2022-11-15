@@ -14,19 +14,23 @@ Au cours de ce TP, nous allons :
 
 Précédemment vous avez suivi mes instructions pour unifier vos éditeurs (coloration syntaxique des fichiers DTD, RNC, XML et XSL), vos terminaux (bash ou zsh), et à l'intérieur de ces terminaux vous avez accès à `git` et `docker`. 
 
-## XML "bien formé"
+## Démonstration
+
+Commencez par regarder avec attention le [tutoriel sur XML](https://drive2.demo.renater.fr/index.php/s/gRX39p3aMx6eDbt) (7').
+
+## Travaux pratiques
+
+### XML "bien formé"
 
 - À l'aide de l'explorateur de fichier, ouvrez `apollinaire_docbook.xml` dans Atom... Ne corrigez pas encore les erreurs...
 - Dans un terminal, lancez la commande `xmllint` appliquée à ce fichier. Elle va détecter les problèmes de forme XML et uniquement ceux-là. L'enjeu est d'apprendre à interpréter les messages d'erreurs et d'en inférer les règles pour qu'un fichier XML soit considéré comme "bien formé".
 - *En fonction des messages d'erreurs*, corrigez le fichier. Il faudra donc lire les intitulés avec attention et repérer le numéro de ligne où l'analyseur réalise qu'il y a un problème (attention, le problème à corriger est parfois avant). Si vous voyez d'autres choses qui semblent être des erreurs mais qui ne sont pas signalées à ce stade, merci de ne pas les corriger tout de suite. Les erreurs de syntaxe ont souvent des effets en cascade : à condition de les traiter dans l'ordre, il est courant qu'en en corrigeant un, les autres disparaissent. 
 
-## XML valide par rapport à un schéma
+### XML valide par rapport à un schéma
 
 On appelle "schéma" ou "définition de type de document" (DTD) les règles spécifiques d'un format.
  
-Commencez par regarder avec attention le [tutoriel sur XML](https://drive2.demo.renater.fr/index.php/s/gRX39p3aMx6eDbt) (7').
-
-### Correction d'une fichier XML pour instancier un schéma
+#### Correction d'une fichier XML pour instancier un schéma
 
 Dans cette partie, nous utiliserons un [DTD réelle](https://fr.wikipedia.org/wiki/DocBook) utilisée pour rédiger de la documentation technique notamment en informatique.
 
@@ -34,7 +38,7 @@ Dans cette partie, nous utiliserons un [DTD réelle](https://fr.wikipedia.org/wi
 - Appliquez la commande avec l'option trouvée, toujours sur le même fichier. Mettez en paramètre, le chemin de la DTD à savoir `dtd/docbookx.dtd`. 
 - *En fonction des messages d'erreurs*, corrigez le fichier XML. Ne vous effrayez pas de la longueur des messages d'erreur, c'est parce que la DTD est très complète. Repérez le `got` ("je m'attendais à ... et j'ai eu ...").
 
-### Correction d'un schéma pour subsumer une instance
+#### Correction d'un schéma pour subsumer une instance
 
 Dans cette partie, nous définirons notre propre DTD, spécialisée pour les CV. 
 
