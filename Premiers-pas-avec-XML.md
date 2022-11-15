@@ -12,11 +12,12 @@ Au cours de ce TP, nous allons :
 
 ## Pré-requis
 
-Précédemment vous avez suivi mes instructions pour unifier vos éditeurs (coloration syntaxique des fichiers DTD, RNC, XML et XSL), vos terminaux (bash ou zsh), et à l'intérieur de ces terminaux vous avez accès à `git` et `docker`. 
+Précédemment vous avez suivi les instructions pour unifier vos éditeurs (coloration syntaxique des fichiers DTD, RNC, XML et XSL), vos terminaux (bash ou zsh), et à l'intérieur de ces terminaux vous avez accès à `git` et `docker`. 
 
 ## Démonstration
 
 Commencez par regarder avec attention le [tutoriel sur XML](https://drive2.demo.renater.fr/index.php/s/gRX39p3aMx6eDbt) (7').
+N'hésitez pas à poser des questions à votre enseignant.
 
 ## Travaux pratiques
 
