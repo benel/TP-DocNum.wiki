@@ -3,6 +3,10 @@
 > - extraire une partie du fichier (TP n°2),
 > - transformer le fichier dans un nouveau format (TP n°3). 
 
+## Pré-requis
+
+Précédemment vous avez suivi les instructions pour unifier vos éditeurs (coloration syntaxique des fichiers DTD, RNC, XML et XSL), vos terminaux (bash ou zsh), et à l'intérieur de ces terminaux vous avez accès à `git` et `docker`. Vous avez par ailleurs "cloné" l'entrepôt contenant les exemples que nous utiliserons lors des trois TP. 
+
 ## Objectifs de ce premier TP
 
 Au cours de ce TP, nous allons : 
@@ -10,9 +14,7 @@ Au cours de ce TP, nous allons :
 2. Vérifier que la structure d'un fichier respecte les règles spécifiques d'un format donné (basé sur XML),
 3. Définir les règles spécifiques d'un format basé sur XML de sorte qu'il subsume des fichiers existants.
 
-## Pré-requis
 
-Précédemment vous avez suivi les instructions pour unifier vos éditeurs (coloration syntaxique des fichiers DTD, RNC, XML et XSL), vos terminaux (bash ou zsh), et à l'intérieur de ces terminaux vous avez accès à `git` et `docker`. 
 
 ## Démonstration
 
