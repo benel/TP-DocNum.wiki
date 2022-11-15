@@ -14,8 +14,6 @@ Au cours de ce TP, nous allons :
 2. Vérifier que la structure d'un fichier respecte les règles spécifiques d'un format donné (basé sur XML),
 3. Définir les règles spécifiques d'un format basé sur XML de sorte qu'il subsume des fichiers existants.
 
-
-
 ## Démonstration
 
 Commencez par regarder avec attention le [tutoriel sur XML](https://drive2.demo.renater.fr/index.php/s/gRX39p3aMx6eDbt) (7').
@@ -37,7 +35,7 @@ On appelle "schéma" ou "définition de type de document" (DTD) les règles spé
 
 Dans cette partie, nous utiliserons un [DTD réelle](https://fr.wikipedia.org/wiki/DocBook) utilisée pour rédiger de la documentation technique notamment en informatique.
 
-- Dans un terminal, lancez la commande `xmllint` sans argument pour avoir la liste de ses options. Repérer celle qui permet de vérifier la validité par rapport à une DTD.
+- Dans un terminal, lancez (sous forme de conteneur comme dans la vidéo) la commande `xmllint` sans argument pour avoir la liste de ses options. Repérer celle qui permet de vérifier la validité par rapport à une DTD.
 - Appliquez la commande avec l'option trouvée, toujours sur le même fichier. Mettez en paramètre, le chemin de la DTD à savoir `dtd/docbookx.dtd`. 
 - *En fonction des messages d'erreurs*, corrigez le fichier XML. Ne vous effrayez pas de la longueur des messages d'erreur, c'est parce que la DTD est très complète. Repérez le `got` ("je m'attendais à ... et j'ai eu ...").
 
