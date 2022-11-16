@@ -24,7 +24,7 @@ N'hésitez pas à poser des questions à votre enseignant.
 ### XML "bien formé"
 
 - À l'aide de l'explorateur de fichier, ouvrez `apollinaire_docbook.xml` dans Atom... Ne corrigez pas encore les erreurs...
-- Dans un terminal, lancez la commande `xmllint` appliquée à ce fichier. Elle va détecter les problèmes de forme XML et uniquement ceux-là. L'enjeu est d'apprendre à interpréter les messages d'erreurs et d'en inférer les règles pour qu'un fichier XML soit considéré comme "bien formé".
+- Dans un terminal, lancez la commande `xmllint` (sous forme de conteneur comme dans la vidéo) appliquée à ce fichier. Elle va détecter les problèmes de forme XML et uniquement ceux-là. L'enjeu est d'apprendre à interpréter les messages d'erreurs et d'en inférer les règles pour qu'un fichier XML soit considéré comme "bien formé".
 - *En fonction des messages d'erreurs*, corrigez le fichier. Il faudra donc lire les intitulés avec attention et repérer le numéro de ligne où l'analyseur réalise qu'il y a un problème (attention, le problème à corriger est parfois avant). Si vous voyez d'autres choses qui semblent être des erreurs mais qui ne sont pas signalées à ce stade, merci de ne pas les corriger tout de suite. Les erreurs de syntaxe ont souvent des effets en cascade : à condition de les traiter dans l'ordre, il est courant qu'en en corrigeant un, les autres disparaissent. 
 
 ### XML valide par rapport à un schéma
