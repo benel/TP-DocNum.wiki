@@ -1,3 +1,7 @@
+# Quelle différence entre la fouille de textes et la recherche de motifs ?
+
+<img width="961" alt="Capture d’écran 2022-12-01 à 10 30 30" src="https://user-images.githubusercontent.com/597307/205017084-8ccb8ab7-c72b-4212-a42b-7387694ed3ea.png">
+
 # Pré-requis
 
 - Le logiciel [Orange](https://orange.biolab.si/download/) de l'Université de Ljubljana doit être installé.
